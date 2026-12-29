@@ -32,7 +32,7 @@ sbx port publish <sandbox> 30141:30141/tcp4
 
 ```bash
 sbx kit validate .
-docker buildx build . -f ./mixin.yaml -t ghcr.io/zubtsov/sbx-pi-web:latest --push
+docker buildx build . -f ./pi-web.yaml -t ghcr.io/zubtsov/sbx-pi-web:latest --push
 ```
 
 ## License
