@@ -3,7 +3,7 @@ schemaVersion: "3"
 kind: mixin
 displayName: Pi Web
 description: Pre-installs @agegr/pi-web inside a Pi Docker Sandbox so the web UI is ready on boot without first-run npm install.
-version: "0.1.0"
+version: "0.1.1"
 sourceUrl: https://github.com/zubtsov/docker-sbx-pi-web
 licenses: [MIT]
 provides:
